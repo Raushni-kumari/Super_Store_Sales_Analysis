@@ -32,7 +32,7 @@ Dashboard Highlights
 
 ## Dashboard Preview
 
-![Super Store Sales Dashboard](Screenshot_2026-12-22_191112.png)
+![Super Store Sales Dashboard]https://github.com/Raushni-kumari/POWER_BI_Super_Store_Sales_Analysis.git
 
 
 
